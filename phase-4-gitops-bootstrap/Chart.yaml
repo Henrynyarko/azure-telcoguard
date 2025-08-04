@@ -1,0 +1,8 @@
+# helm-charts/cf-billing-api/Chart.yaml
+
+apiVersion: v2
+name: cf-billing-api
+description: A mock telco billing API
+version: 0.1.0
+appVersion: "1.0.0"
+
